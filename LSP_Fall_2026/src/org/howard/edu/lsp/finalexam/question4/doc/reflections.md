@@ -1,0 +1,5 @@
+Throughout my time pursuing my degree I have seen AI go from helpful to a vital tool. It has already changed the landscape for the entire tech field especially being a computer scientist. I believe it will be something that we won't be able to not use if we want to stay up to speed with everyone else. 
+
+While it can still write code. Humans still need to have oversight as we've seen in the past with many projects and important data being altered incorrectly or outright deleted by the mistake of AI. Now as AI progresses and makes these mistakes less what being a computer scientist will be will change. 
+
+Being a computer scientist has always been being a problem solver and that will not change. the speed at which problems can be solved will jump drastically so it will be up to us to find out the full limits of ai and continue building so that We can continue to solve problems more effectively and quickly.
