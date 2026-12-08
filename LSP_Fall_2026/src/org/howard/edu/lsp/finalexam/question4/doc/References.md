@@ -1,1 +1,1 @@
-No references or ai was used for this question.
+No AI tools or Internet resources were used in preparing this response.
