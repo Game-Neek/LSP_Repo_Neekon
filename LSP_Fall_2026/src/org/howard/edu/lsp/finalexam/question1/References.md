@@ -1,0 +1,1 @@
+I used gemini and the conversation can be found here: https://share.gemini.google/YumVlA1k4ujI

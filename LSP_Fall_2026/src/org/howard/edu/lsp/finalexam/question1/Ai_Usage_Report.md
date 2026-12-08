@@ -1,1 +1,0 @@
-Gemini was used the conversation can be found here: https://share.gemini.google/T2gNJmWargZK
